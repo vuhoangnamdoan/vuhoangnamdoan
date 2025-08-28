@@ -1,4 +1,4 @@
-*VU HOANG NAM DOAN*, Deakin University Burwood VIC
+*NAM DOAN*, Deakin University Burwood VIC
 - Student Number: s224021565
 - Course: Bachelor of Data Science (School of Information Technology)
 - Outlook: s224021565@deakin.edu.au
