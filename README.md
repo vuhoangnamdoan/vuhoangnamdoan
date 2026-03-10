@@ -14,7 +14,7 @@
 Hi there 👋
 - 👩‍🦲 I was born in 2005, I'm 20 years old when writing this file.
 - 🤔 I’m looking for help with jobs, internships, and knowledge.
-- 💬 Ask me about everything related to Data Science, Cloud, and Software.
+- 💬 Ask me about everything related to Data Science, Cloud, and AI.
 - 📫 How to reach me: Look for my social media in my personal profile.
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: I'm an international student from Vietnam.
