@@ -1,7 +1,6 @@
 *NAM DOAN*, Deakin University Burwood VIC
 - Student Number: s224021565
 - Course: Bachelor of Data Science (School of Information Technology)
-- Outlook: s224021565@deakin.edu.au
 - Email: vuhoangnamdoan1605@gmail.com
 - LinkedIn: [Vu Hoang Nam Doan](https://www.linkedin.com/in/vuhoangnamdoan/)
 
